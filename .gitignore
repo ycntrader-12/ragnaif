@@ -1,0 +1,25 @@
+# Environnement
+venv/
+.env
+*.env
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Données générées
+data/extraction_result.json
+data/*.json
+!data/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
